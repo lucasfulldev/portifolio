@@ -216,7 +216,6 @@ h1 em {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 22px;
-  margin-top: 22px;
 }
 .work-notes article { padding: 24px; }
 
